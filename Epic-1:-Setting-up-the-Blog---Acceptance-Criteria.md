@@ -1,14 +1,15 @@
-# Epic 1: Setting up the Blog + Acceptance Criteria
+# Epic 1: Adding Blog Content + Acceptance Criteria
 
 ## Epic Description
-As a user, I want to access a well-organized Hexo blog that provides a clear introduction to Docker, containerization, and virtualization, so I can learn DevOps concepts in a structured and accessible way.
+This epic focuses on adding written content for various blog posts about DevOps, including Docker, containerization, scaling, and more.
 
 ## Acceptance Criteria
-- The blog must be set up using Hexo and hosted in a repository.
-- The homepage should have a clear title (e.g., "Beginner’s Guide to DevOps").
-- A working navigation menu must be present, linking to individual articles.
+- Write and format each blog post with proper headings, links, and any required images or diagrams.
+- Ensure content is beginner-friendly and provides practical examples.
 
-## Related GitHub Issue
-- [Containerization Articles](https://github.com/kl63/is373_project/issues/3) 
-- [Docker Articles](https://github.com/kl63/is373_project/issues/2) 
-- [Containerization vs  Virtualization Articles](https://github.com/kl63/is373_project/issues/9) 
+## Related User Stories
+- [User Story 1: Docker](https://github.com/your-repo/issues/3)
+- [User Story 2: Containerization](https://github.com/your-repo/issues/4)
+
+
+\

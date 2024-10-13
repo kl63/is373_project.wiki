@@ -1,12 +1,12 @@
 # Initiative + Acceptance Criteria
 
 ## Initiative
-The goal of this project is to provide an easy-to-follow survival guide for DevOps beginners, covering key topics such as Docker, containerization, and virtualization.
+The project aims to provide content for a survival guide blog focused on DevOps concepts, such as Docker, containerization, and virtualization, targeted at beginners.
 
 ## Acceptance Criteria
-- The survival guide should be accessible via a well-organized Hexo site.
-- The blog must contain sections on Docker, containerization, and virtualization.
-- Each article should be informative and simple enough for beginners to understand.
+- The blog must include beginner-friendly content on DevOps topics.
+- Each article should be clear, easy to follow, and explain core concepts.
+- The Hexo blog layout should remain simple and functional.
 
 
 

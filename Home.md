@@ -3,7 +3,7 @@ Welcome to the is373_project wiki!
 
 # User Stories Index
 
-## [1.0 Initiative + Acceptance Criteria](./wiki/Initiative)
+## [1.0 Initiative + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/Initiative)
 
 Provide an easy-to-follow guide for DevOps beginners with content on Docker, containerization, and virtualization.
 

@@ -10,31 +10,31 @@ PThe project aims to provide content for a survival guide blog focused on DevOps
 
 ---
 
-## [1.1 Epic 1: Setting up the Blog + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/Epic-1:-Setting-up-the-Blog---Acceptance-Criteria)
+## [1.1 Epic 1: Setting up the Blog + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/1.1-Epic-1---Acceptance-Criteria)
 
-**Epic:** As a user, I want to access a well-organized Hexo blog that provides a clear introduction to Docker, containerization, and virtualization.
+**Epic:** This epic focuses on adding written content for various blog posts about DevOps, including Docker, containerization, scaling, and more.
 
-### [1.1.1 User Story 1: Set up Hexo site + Acceptance Criteria](./wiki/User-Story-1-Setup-Hexo)
+### [1.1.1 User Story 1: Set up Hexo site + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/1.1.1-User-story-1---Acceptance-Criteria)
 
-**User Story:** As a user, I want to access the Hexo blog site for DevOps beginners.
+**User Story:** As a beginner, I want to learn about foundational concepts in DevOps, so I can build a solid understanding of containerization and related technologies.
 
-### [1.1.2 User Story 2: Add menu links to Docker and containerization + Acceptance Criteria](./wiki/User-Story-2-Menu-Links)
+### [1.1.2 User Story 2: Add menu links to Docker and containerization + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/1.1.2-User-Story-2---Acceptance-Criteria)
 
-**User Story:** As a user, I want to navigate to articles on Docker and containerization using the menu.
+**User Story:** As a beginner, I want to expand my knowledge of DevOps practices, so I can understand more advanced topics in the field.
 
 ---
 
-## [1.2 Epic 2: Writing Content for the Blog + Acceptance Criteria](./wiki/Epic2-Writing-Content)
+## [1.2 Epic 2: Writing Content for the Blog + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/1.2-Epic-2---Acceptance-Criteria)
 
-**Epic:** As a user, I want to read beginner-friendly articles on Docker, containerization, and virtualization.
+**Epic:** This epic focuses on implementing automated Playwright tests to ensure the functionality and correctness of both the blog post content and essential site elements, enhancing the overall user experience on the blog.
 
-### [1.2.1 User Story 1: Write an article on Docker + Acceptance Criteria](./wiki/User-Story-3-Docker-Article)
+### [1.2.1 User Story 1: Write an article on Docker + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/1.2.1-User-Story-1---Acceptance-Criteria)
 
-**User Story:** As a user, I want to read a beginner-friendly article on Docker.
+**User Story:** As a developer, I want to ensure that the blog post content is displayed correctly, so that users can read and learn from the articles without issues.
 
-### [1.2.2 User Story 2: Write an article on virtualization vs containerization + Acceptance Criteria](./wiki/User-Story-4-Virtualization-vs-Containerization)
+### [1.2.2 User Story 2: Write an article on virtualization vs containerization + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/1.2.2-User-Story-2---Acceptance-Criteria)
 
-**User Story:** As a user, I want to understand the differences between virtualization and containerization through an article.
+**User Story:** As a developer, I want to ensure that essential site elements function correctly so that users have a seamless navigation experience across the website.
 
 
 

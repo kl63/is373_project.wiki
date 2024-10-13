@@ -9,7 +9,7 @@ Provide an easy-to-follow guide for DevOps beginners with content on Docker, con
 
 ---
 
-## [1.1 Epic 1: Setting up the Blog + Acceptance Criteria](./wiki/Epic1-Setup-Blog)
+## [1.1 Epic 1: Setting up the Blog + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/Epic-1:-Setting-up-the-Blog---Acceptance-Criteria)
 
 **Epic:** As a user, I want to access a well-organized Hexo blog that provides a clear introduction to Docker, containerization, and virtualization.
 

@@ -5,7 +5,8 @@ Welcome to the is373_project wiki!
 
 ## [1.0 Initiative + Acceptance Criteria](https://github.com/kl63/is373_project/wiki/Initiative)
 
-Provide an easy-to-follow guide for DevOps beginners with content on Docker, containerization, and virtualization.
+PThe project aims to provide content for a survival guide blog focused on DevOps concepts, such as Docker, containerization, virtualization,and more targeted at beginners.
+
 
 ---
 

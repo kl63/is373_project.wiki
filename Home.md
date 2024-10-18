@@ -28,3 +28,6 @@
       As a developer, I want to ensure that essential site elements function correctly so that users have a seamless navigation experience across the website.
 
 ---
+## Persona:
+
+[Persona, Value Proposition, & User Stories](https://github.com/kl63/is373_project/wiki/Sports-CMS-%E2%80%90-Persona)
